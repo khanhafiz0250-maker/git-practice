@@ -18,4 +18,5 @@ Learning Git Pull and Push Operations
 I have successfully learned Git Pull operation.
 I have successfully learned Git Pull operation.
 
-I have successfully practised Git Push and Pull.
+I have successfully practised Git Push and Pull.                        
+Practising Git Push operation from my local computer.
