@@ -17,3 +17,5 @@ Learning Git and GitHub step by step!
 Learning Git Pull and Push Operations
 I have successfully learned Git Pull operation.
 I have successfully learned Git Pull operation.
+
+I have successfully practised Git Push and Pull.
